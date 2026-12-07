@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohid Daman Khan</title>
+<meta name="description" content="Ten activities, one problem: health, schools and maps that don’t reach people in Southern Punjab. Results link to their proofs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/textures.css">
+</head>
+<body>
+<header class="top band">
+  <a class="brand" href="#">Mohid Daman Khan</a>
+  <nav class="nav" aria-label="Main">
+    <a href="#">Activities</a>
+    <a href="#evidence">Proof</a>
+    <a href="#about">About</a>
+    <a href="#list">Plain list</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HOME -->
+  <section id="home" class="view">
+    <div class="hero band">
+      <div class="hero-text">
+        <h1 id="problem"></h1>
+        <p id="intro" class="lead"></p>
+        <p class="hint">Press a key on the phone, or type 1–9 and 0 on your keyboard.</p>
+      </div>
+
+      <!-- PHONE. The 3D chat replaces what's inside #phone-stage, keeping #phone-api calls (see README). -->
+      <div id="phone-stage" class="phone-stage">
+        <div class="phone" aria-label="Keypad phone">
+          <div class="phone-ear" aria-hidden="true"></div>
+          <div class="screen" aria-live="polite">
+            <div class="screen-top"><span aria-hidden="true">▮▮▮▯</span><span id="scr-status">READY</span></div>
+            <div id="scr-num" class="screen-num">--</div>
+            <div id="scr-text" class="screen-text">PRESS A KEY</div>
+          </div>
+          <div id="keypad" class="keypad"></div>
+        </div>
+      </div>
+
+      <article id="detail" class="detail" aria-live="polite"></article>
+
+      <!-- Sketch map (js/map.js): where each activity happened. Not to scale.
+           Wide screens: under the intro, beside the phone. Phones: straight after the phone. -->
+      <div id="map" class="map-band"></div>
+    </div>
+
+    <!-- All ten, 1 to 0 in keypad order (app.js) -->
+    <div id="acts" class="acts-band band"></div>
+  </section>
+
+  <!-- OTHER VIEWS are rendered into here -->
+  <section id="page" class="view band" hidden></section>
+</main>
+
+<footer class="foot band">
+  <p>Tap a proof ID (like P07-01) to see the record behind that result. Private records stay private: counts and redacted samples only.</p>
+  <p id="updated"></p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/figures.js"></script>
+<script src="js/app.js"></script>
+<script src="js/map.js"></script>
+<script src="js/textures.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script>
+<script type="module" src="js/phone3d.js"></script>
+</body>
+</html>
