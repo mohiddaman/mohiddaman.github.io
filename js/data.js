@@ -3,6 +3,7 @@ window.SITE = {
   "name": "Mohid Daman Khan",
   "problem": "The information existed. It just didn’t travel.",
   "intro": "In the villages my family comes from, doctors, schools and even maps exist on paper but don’t reach people.",
+  "who": "I’m an A-Level student at Lahore Grammar School, Multan.",
   "updated": "January 2027",
   "siteUrl": "https://mohiddaman.github.io",
   "activities": [
@@ -691,10 +692,5 @@ window.SITE = {
     }
   },
   "evidence": [],
-  "people": {},
-  "about": [
-    "Lahore Grammar School, Multan. Cambridge A-Levels in Maths, Physics and Computer Science, with Further Maths and Economics at AS.",
-    "Applying for applied maths, data science and computer science.",
-    "I self-studied through O- and A-Levels without academies or tutors, mostly from past papers."
-  ]
+  "people": {}
 };
