@@ -6,8 +6,6 @@
 body{position:relative;min-height:100vh}
 
 body::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;opacity:var(--grain);background:light-dark(#1B1E22,#E9E6DE);-webkit-mask:var(--grain-img);mask:var(--grain-img)}
-body[data-view=list]::before{display:none}
-body[data-view=list]{background:#fff;color:#000}
 :root{--grain-img:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.2 0 0 0 -0.55'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
 #page .page-head{position:relative;isolation:isolate}
 #page[data-tex] .page-head::before{content:"";position:absolute;z-index:-1;top:-40px;bottom:-40px;left:calc(50% - 50vw);width:100vw;pointer-events:none;background:var(--tex);
