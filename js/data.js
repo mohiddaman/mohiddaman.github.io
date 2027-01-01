@@ -255,7 +255,7 @@ window.SITE = {
           "proof": "P08-01"
         },
         {
-          "text": "Trained 6 student mappers",
+          "text": "Trained 5 student mappers",
           "proof": ""
         }
       ],
@@ -475,7 +475,7 @@ window.SITE = {
         ],
         [
           "What we did",
-          "I trained 6 student mappers. We traced roads and buildings from satellite imagery through Humanitarian OpenStreetMap Team tasks, then checked them on the ground."
+          "I trained 5 student mappers. We traced roads and buildings from satellite imagery through Humanitarian OpenStreetMap Team tasks, then checked them on the ground."
         ],
         [
           "What happened",
