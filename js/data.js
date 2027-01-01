@@ -3,7 +3,7 @@ window.SITE = {
   "name": "Mohid Daman Khan",
   "problem": "The information existed. It just didn’t travel.",
   "intro": "In the villages my family comes from, doctors, schools and even maps exist on paper but don’t reach people.",
-  "updated": "December 2026",
+  "updated": "January 2027",
   "siteUrl": "https://mohiddaman.github.io",
   "activities": [
     {
@@ -274,12 +274,12 @@ window.SITE = {
       "hours": "16 hrs/week, 21 weeks/year",
       "stage": "ongoing",
       "line": "Best Delegate at BNMUN; one of five on LGS’s school team at LUMUN.",
-      "did": "Delegate; Chief of Staff, LGS Debate Club (Grade 10); committee role at BNMMUN II (Grade 11).",
-      "role": "Delegate; Chief of Staff, LGS Debate Club.",
+      "did": "Delegate; Chief of Staff, LGS Debate Club (Grade 10); committee role at BNMMUN II (Grade 11). I competed at the LUMUN, BNMUN and BMMUN conferences, and planned a debate training session attended by about 100 students.",
+      "role": "Delegate; Chief of Staff, LGS Debate Club (Grade 10); committee role at BNMMUN II (Grade 11).",
       "summary": "Debate and Model UN at school and on the LUMUN, BNMUN and BMMUN circuits.",
       "results": [
         {
-          "text": "Best Delegate, BNMUN (Grade 10)",
+          "text": "Best Delegate, BNMUN (Grade 10, 100 participants)",
           "proof": "P09-01"
         },
         {
@@ -287,8 +287,20 @@ window.SITE = {
           "proof": "P09-02"
         },
         {
+          "text": "Outstanding Diplomacy, BMMUN IV (Grade 8)",
+          "proof": "P09-02"
+        },
+        {
           "text": "One of five on LGS’s school team at LUMUN",
           "proof": "P09-04"
+        },
+        {
+          "text": "Helped run a committee of 50+ delegates at BNMMUN II (Grade 11)",
+          "proof": "P09-03"
+        },
+        {
+          "text": "Planned a debate training session attended by about 100 students (Grade 10)",
+          "proof": ""
         }
       ],
       "key": 0,
@@ -679,12 +691,6 @@ window.SITE = {
     }
   },
   "evidence": [],
-  "proofSample": {
-    "id": "SAMPLE",
-    "what": "Example only: how each proof will look once it’s uploaded",
-    "type": "Document",
-    "date": "Date it’s from"
-  },
   "people": {},
   "about": [
     "Lahore Grammar School, Multan. Cambridge A-Levels in Maths, Physics and Computer Science, with Further Maths and Economics at AS.",
